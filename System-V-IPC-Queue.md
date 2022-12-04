@@ -7,18 +7,19 @@ System V IPC is the name given to three interprocess
        System V message queues allow data to be exchanged in units
        called messages.  Each messages can have an associated priority,
        POSIX message queues provide an alternative API for achieving the
-       same result; see [mq_overview(7)](https://man7.org/linux/man-pages/man7/mq_overview.7.html).
 
        The System V message queue API consists of the following system
        calls:
 
-# IPCQueue ipcQueue(qid, type);
+## 1- message queues
+
+### # IPCQueue ipcQueue(qid, type);
  qid = Qeueu ID;
  type = create or get Queue;
 
-# ipcQueue.getQFirst<T>(&t, sizeof(T))
+### # ipcQueue.getQFirst<T>(&t, sizeof(T))
  get first item in queue 
 
-# ipcQueue.putQ<T>(&t, sizeof(T))
+### # ipcQueue.putQ<T>(&t, sizeof(T))
  put to Queue
 
